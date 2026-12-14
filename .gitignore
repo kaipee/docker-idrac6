@@ -3,3 +3,14 @@ idrac_password.txt
 idrac_user.txt
 idrac_port.txt
 app/*
+
+# Environment files contain credentials - never commit these
+.env
+.env.*
+!.env.example
+.dev.env
+.prod.env
+
+# JVM crash logs can contain command lines with credentials
+hs_err_pid*.log
+*.hprof
